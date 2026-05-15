@@ -1,0 +1,196 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/background_main">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/toolbar_height"
+        android:background="@color/primary"
+        app:navigationIcon="@drawable/ic_back"
+        app:navigationIconTint="@color/text_white"
+        app:title="@string/report_title"
+        app:titleTextColor="@color/text_white"
+        app:titleTextAppearance="@style/ToolbarTitle" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/spacing_md">
+
+            <!-- Camera Preview Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="280dp"
+                app:cardCornerRadius="@dimen/corner_radius_xl"
+                app:cardElevation="@dimen/elevation_card"
+                app:strokeColor="@color/outline"
+                app:strokeWidth="0.5dp"
+                android:layout_marginBottom="@dimen/spacing_sm">
+
+                <FrameLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <androidx.camera.view.PreviewView
+                        android:id="@+id/previewView"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent" />
+
+                    <ImageView
+                        android:id="@+id/imgCaptured"
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:scaleType="centerCrop"
+                        android:visibility="gone"
+                        android:contentDescription="Captured Photo" />
+
+                    <FrameLayout
+                        android:id="@+id/captureOverlay"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_gravity="bottom"
+                        android:background="@color/camera_overlay"
+                        android:padding="@dimen/spacing_md">
+
+                        <ImageButton
+                            android:id="@+id/btnCapture"
+                            android:layout_width="@dimen/camera_button_size"
+                            android:layout_height="@dimen/camera_button_size"
+                            android:layout_gravity="center"
+                            android:background="@drawable/bg_capture_button"
+                            android:src="@drawable/ic_camera"
+                            app:tint="@color/primary"
+                            android:scaleType="centerInside"
+                            android:contentDescription="Capture Photo"
+                            android:elevation="4dp" />
+                    </FrameLayout>
+                </FrameLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Retake Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnRetake"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/retake_photo"
+                android:textAllCaps="false"
+                android:visibility="gone"
+                style="@style/Widget.Material3.Button.TextButton"
+                android:textColor="@color/primary"
+                app:icon="@drawable/ic_camera"
+                app:iconTint="@color/primary"
+                app:iconGravity="textStart"
+                app:iconPadding="8dp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="@dimen/spacing_sm" />
+
+            <!-- Issue Type Selector -->
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
+                android:hint="@string/select_issue_type"
+                app:boxCornerRadiusTopStart="@dimen/corner_radius"
+                app:boxCornerRadiusTopEnd="@dimen/corner_radius"
+                app:boxCornerRadiusBottomStart="@dimen/corner_radius"
+                app:boxCornerRadiusBottomEnd="@dimen/corner_radius"
+                app:boxStrokeColor="@color/primary"
+                android:layout_marginBottom="@dimen/spacing_md">
+
+                <AutoCompleteTextView
+                    android:id="@+id/spinnerIssueType"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="none"
+                    android:textSize="@dimen/text_body"
+                    android:padding="@dimen/spacing_md" />
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <!-- GPS Location Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="@dimen/corner_radius_lg"
+                app:cardElevation="@dimen/elevation_card"
+                app:strokeColor="@color/outline"
+                app:strokeWidth="0.5dp"
+                android:layout_marginBottom="@dimen/spacing_lg">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal"
+                    android:gravity="center_vertical"
+                    android:padding="@dimen/spacing_md">
+
+                    <ImageView
+                        android:layout_width="@dimen/icon_size"
+                        android:layout_height="@dimen/icon_size"
+                        android:src="@drawable/ic_location"
+                        app:tint="@color/primary"
+                        android:contentDescription="Location" />
+
+                    <LinearLayout
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:orientation="vertical"
+                        android:layout_marginStart="@dimen/spacing_sm">
+
+                        <TextView
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/gps_location"
+                            android:textSize="@dimen/text_small"
+                            android:textColor="@color/text_secondary"
+                            android:textStyle="bold" />
+
+                        <TextView
+                            android:id="@+id/tvLocationStatus"
+                            android:layout_width="wrap_content"
+                            android:layout_height="wrap_content"
+                            android:text="@string/fetching_location"
+                            android:textSize="@dimen/text_caption"
+                            android:textColor="@color/text_primary"
+                            android:layout_marginTop="2dp" />
+                    </LinearLayout>
+
+                    <ProgressBar
+                        android:id="@+id/progressLocation"
+                        android:layout_width="24dp"
+                        android:layout_height="24dp"
+                        android:indeterminate="true"
+                        style="?android:attr/progressBarStyleSmall" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Submit Button -->
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnSubmit"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/btn_submit_report"
+                android:textSize="@dimen/text_body"
+                android:textAllCaps="false"
+                android:fontFamily="sans-serif-medium"
+                android:paddingVertical="14dp"
+                app:cornerRadius="@dimen/corner_radius_lg"
+                app:backgroundTint="@color/primary"
+                app:icon="@drawable/ic_arrow_forward"
+                app:iconGravity="end"
+                app:iconPadding="8dp" />
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

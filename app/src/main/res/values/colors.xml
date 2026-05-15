@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Material Design 3 Primary Palette — Teal -->
+    <color name="primary">#006D77</color>
+    <color name="primary_dark">#004E57</color>
+    <color name="primary_light">#83C5BE</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary_container">#A7E8E0</color>
+    <color name="on_primary_container">#002022</color>
+
+    <!-- Secondary — Warm Coral -->
+    <color name="secondary">#E29578</color>
+    <color name="secondary_container">#FFDDD2</color>
+    <color name="on_secondary">#FFFFFF</color>
+    <color name="on_secondary_container">#3D1E10</color>
+
+    <!-- Tertiary — Soft Indigo -->
+    <color name="tertiary">#5C6BC0</color>
+    <color name="tertiary_container">#DEE0FF</color>
+    <color name="on_tertiary">#FFFFFF</color>
+
+    <!-- Backgrounds & Surfaces -->
+    <color name="background_main">#F5F7FA</color>
+    <color name="background_card">#FFFFFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#EEF2F6</color>
+    <color name="surface_container">#F0F4F8</color>
+    <color name="on_surface">#1C1B1F</color>
+    <color name="on_surface_variant">#49454F</color>
+
+    <!-- Text -->
+    <color name="text_primary">#1A1C1E</color>
+    <color name="text_secondary">#6B7280</color>
+    <color name="text_white">#FFFFFF</color>
+    <color name="text_hint">#9CA3AF</color>
+
+    <!-- Status Colors -->
+    <color name="status_pending">#F59E0B</color>
+    <color name="status_pending_bg">#FEF3C7</color>
+    <color name="status_in_progress">#3B82F6</color>
+    <color name="status_in_progress_bg">#DBEAFE</color>
+    <color name="status_resolved">#10B981</color>
+    <color name="status_resolved_bg">#D1FAE5</color>
+
+    <!-- Action Colors -->
+    <color name="error_red">#EF4444</color>
+    <color name="error_container">#FECACA</color>
+    <color name="success_green">#10B981</color>
+    <color name="success_container">#D1FAE5</color>
+    <color name="warning_amber">#F59E0B</color>
+
+    <!-- Gradient -->
+    <color name="gradient_start">#006D77</color>
+    <color name="gradient_center">#005A63</color>
+    <color name="gradient_end">#004E57</color>
+
+    <!-- Stat Card Colors -->
+    <color name="stat_total_bg">#E0F2F1</color>
+    <color name="stat_total_icon">#006D77</color>
+    <color name="stat_pending_bg">#FEF3C7</color>
+    <color name="stat_pending_icon">#D97706</color>
+    <color name="stat_resolved_bg">#D1FAE5</color>
+    <color name="stat_resolved_icon">#059669</color>
+
+    <!-- Misc -->
+    <color name="divider">#E5E7EB</color>
+    <color name="ripple_light">#1A006D77</color>
+    <color name="camera_overlay">#80000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="card_shadow">#0D000000</color>
+    <color name="outline">#C4C6CF</color>
+    <color name="scrim">#80000000</color>
+
+    <!-- Bottom Nav -->
+    <color name="bottom_nav_bg">#FFFFFF</color>
+    <color name="bottom_nav_active">#006D77</color>
+    <color name="bottom_nav_inactive">#9CA3AF</color>
+</resources>

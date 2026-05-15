@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma-Raste Reporter</string>
+    <string name="home_title">Namma-Raste</string>
+    <string name="home_subtitle">Smart City Infrastructure Reporter</string>
+    <string name="home_greeting">Welcome back!</string>
+    <string name="btn_report_issue">Report Issue</string>
+    <string name="btn_track_status">Track Status</string>
+    <string name="btn_my_reports">My Reports</string>
+    <string name="btn_settings">Settings</string>
+
+    <!-- Bottom Navigation -->
+    <string name="nav_home">Home</string>
+    <string name="nav_report">Report</string>
+    <string name="nav_my_reports">Reports</string>
+    <string name="nav_settings">Settings</string>
+
+    <!-- Report Issue -->
+    <string name="report_title">Report an Issue</string>
+    <string name="capture_photo">Capture Photo</string>
+    <string name="select_issue_type">Select Issue Type</string>
+    <string name="step_photo">Photo</string>
+    <string name="step_details">Details</string>
+    <string name="step_submit">Submit</string>
+    <string name="btn_submit_report">Submit Report</string>
+    <string name="fetching_location">Fetching GPS location…</string>
+    <string name="location_acquired">Location acquired</string>
+    <string name="location_failed">Unable to get location. Please enable GPS.</string>
+    <string name="photo_required">Please capture a photo first</string>
+    <string name="issue_type_required">Please select an issue type</string>
+    <string name="location_required">Location not available. Please wait or enable GPS.</string>
+    <string name="submitting">Submitting…</string>
+    <string name="retake_photo">Retake Photo</string>
+    <string name="gps_location">GPS Location</string>
+
+    <!-- Ticket Confirmation -->
+    <string name="ticket_title">Report Submitted!</string>
+    <string name="ticket_subtitle">Your report has been successfully submitted</string>
+    <string name="ticket_label">Your Ticket ID</string>
+    <string name="ticket_copy">Copy Ticket ID</string>
+    <string name="ticket_copied">Ticket ID copied to clipboard</string>
+    <string name="btn_go_home">Go to Home</string>
+    <string name="btn_view_my_reports">View My Reports</string>
+    <string name="confirmation_message">Your report has been logged. The maintenance team will review and take appropriate action. You can track progress using your ticket ID.</string>
+
+    <!-- Track Status -->
+    <string name="track_title">Track Your Report</string>
+    <string name="enter_ticket_id">Enter Ticket ID</string>
+    <string name="ticket_id_hint">e.g. NR-123456</string>
+    <string name="btn_search">Search</string>
+    <string name="ticket_not_found">No report found for this Ticket ID</string>
+    <string name="enter_ticket_first">Please enter a Ticket ID</string>
+    <string name="label_issue_type">Issue Type</string>
+    <string name="label_location">Location</string>
+    <string name="label_timestamp">Reported On</string>
+    <string name="label_status">Status</string>
+    <string name="btn_view_on_map">View on Map</string>
+
+    <!-- Status Timeline -->
+    <string name="timeline_submitted">Submitted</string>
+    <string name="timeline_under_review">Under Review</string>
+    <string name="timeline_in_progress">In Progress</string>
+    <string name="timeline_resolved">Resolved</string>
+
+    <!-- Status Values -->
+    <string name="status_pending">Pending</string>
+    <string name="status_in_progress">In Progress</string>
+    <string name="status_resolved">Resolved</string>
+
+    <!-- My Reports -->
+    <string name="my_reports_title">My Reports</string>
+    <string name="no_reports">No reports yet</string>
+    <string name="no_reports_subtitle">Tap the + button to report an infrastructure issue</string>
+    <string name="report_detail_title">Report Details</string>
+    <string name="filter_all">All</string>
+    <string name="filter_pending">Pending</string>
+    <string name="filter_in_progress">In Progress</string>
+    <string name="filter_resolved">Resolved</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="dark_mode_subtitle">Switch between light and dark theme</string>
+    <string name="about_title">About</string>
+    <string name="about_description">Namma-Raste Reporter v3.0\nSmart City Infrastructure Reporting Tool\nBuilt for safer roads and better cities.</string>
+    <string name="app_version">Version 3.0</string>
+    <string name="notifications_title">Notifications</string>
+    <string name="notifications_subtitle">Receive updates on your reported issues</string>
+
+    <!-- Map -->
+    <string name="map_title">Issue Location</string>
+
+    <!-- Permissions -->
+    <string name="camera_permission_required">Camera permission is required to capture photos</string>
+    <string name="location_permission_required">Location permission is required to tag your report</string>
+    <string name="permissions_needed">Permissions Required</string>
+
+    <!-- Quick Stats -->
+    <string name="stat_total">Total Reports</string>
+    <string name="stat_pending">Pending</string>
+    <string name="stat_resolved">Resolved</string>
+    <string name="quick_overview">Quick Overview</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="capture_and_submit">Capture &amp; Submit</string>
+    <string name="find_your_report">Find Your Report</string>
+    <string name="view_all_reports">View All Reports</string>
+    <string name="theme_and_more">Theme &amp; More</string>
+
+    <!-- Issue type array -->
+    <string-array name="issue_types">
+        <item>Pothole</item>
+        <item>Road Crack</item>
+        <item>Garbage</item>
+        <item>Waterlogging</item>
+        <item>Broken Streetlight</item>
+        <item>Traffic Signal Damage</item>
+        <item>Fallen Tree</item>
+        <item>Drainage Block</item>
+    </string-array>
+</resources>
